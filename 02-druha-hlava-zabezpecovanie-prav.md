@@ -158,6 +158,10 @@ Odsek 5 upravuje **hladovku**. Obvinený sa predvedie na lekárske vyšetrenie n
 
 Príklad: Obvinený vyhlási hladovku v piatok večer. V pondelok ho vyšetrí lekár, ďalšie kontroly prebehnú najneskôr vo štvrtok a v nedeľu; ak hladovku neukončí, po uplynutí siedmich dní od vyhlásenia riaditeľ informuje prokurátora a súd.
 
+**Neodkladná starostlivosť vo vydávacej väzbe.** Pri posúdení sťažnosti proti väzbe súd poukázal na postup ústavu podľa § 19 ods. 4 v znení k 16. 5. 2017 pre prípad, že neodkladnú starostlivosť nemožno zabezpečiť ústavným lekárom. Tento postup uviedol ako jednu zo záruk poskytnutia pomoci pri zhoršení zdravotného stavu. V posudzovanej veci dôvod na prepustenie nezistil.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
+
 ### § 20
 
 **Znenie predpisu:**
@@ -203,6 +207,10 @@ Odsek 5 upravuje **potreby osobnej hygieny**. Ak ich obvinený pri prijatí nem�
 Ustanovenie § 22 upravuje **oznamovaciu povinnosť pri závažnom ochorení obvineného**. Ak obvinený ochorie na nevyliečiteľnú životu nebezpečnú chorobu alebo nevyliečiteľnú duševnú chorobu, ktorú nemožno liečiť v podmienkach Zboru väzenskej a justičnej stráže (vyhláška tu zavádza skratku „zbor“), riaditeľ ústavu na návrh lekára oznámi túto skutočnosť príslušnému prokurátorovi alebo súdu; vždy však aj prokurátorovi vykonávajúcemu dozor nad zachovávaním zákonnosti v ústave. Prílohou oznámenia je lekárska správa.
 
 Účelom je, aby orgán, ktorý rozhoduje o väzbe, mohol posúdiť, či je ďalšie trvanie väzby so zreteľom na zdravotný stav obvineného primerané, prípadne či ju nemožno nahradiť iným opatrením. Ústav sám o prepustení nerozhoduje; jeho úlohou je včas a úplne informovať. Kumulatívne predpoklady sú dva: choroba musí byť nevyliečiteľná (a buď životu nebezpečná, alebo duševná) a súčasne ju nemožno liečiť v podmienkach zboru. Ak ju možno liečiť v nemocnici pre obvinených a odsúdených, oznamovacia povinnosť podľa tohto ustanovenia nevzniká, hoci informovanie orgánu môže byť aj vtedy vhodné. Obdobnú konštrukciu oznámenia s lekárskou správou obsahuje § 52 ods. 2 pre tehotenstvo obvinenej.
+
+**Oznamovacia povinnosť pri vážnom ochorení.** Najvyšší súd pri preskúmaní vydávacej väzby poukázal na postup podľa § 22 v znení k 16. 5. 2017. Pri splnení podmienok ustanovenia riaditeľ ústavu na návrh lekára oznámi skutočnosť príslušnému prokurátorovi alebo súdu a vždy aj dozorovému prokurátorovi. K oznámeniu sa prikladá lekárska správa. Súd tento postup opísal pre prípad zhoršenia stavu.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
 
 ### § 23 — Veci osobnej potreby
 
